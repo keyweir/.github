@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keyweir/.github/main/profile/banner-dark.png">
-    <img src="https://raw.githubusercontent.com/keyweir/.github/main/profile/banner.png" alt="Keyweir: licences for software that runs on your customers' machines" width="100%">
+    <img src="https://raw.githubusercontent.com/keyweir/.github/main/profile/banner.png" alt="Keyweir" width="100%">
   </picture>
 </p>
 
